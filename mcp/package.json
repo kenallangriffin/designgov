@@ -4,9 +4,10 @@
   "description": "MCP server that serves a repository's designgov.md brand, behavior and accessibility contract to AI coding agents",
   "main": "dist/index.js",
   "scripts": {
-    "build": "tsc && chmod +x dist/index.js",
+    "build": "tsc",
     "test": "npm run build && node test/run.mjs",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
   },
   "keywords": [
     "mcp",
