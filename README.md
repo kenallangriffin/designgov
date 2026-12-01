@@ -247,6 +247,10 @@ Before generating any UI component, read designgov.md.
 - Follow the destructive action protocol for any irreversible action
 ```
 
+**5. Or give your agent live access through MCP**
+
+[`mcp/`](./mcp) contains `designgov-mcp`, an MCP server that turns your `designgov.md` into tools an agent can call mid-task. It can look up a product's brand tier, find the approved component for a job, check a planned interaction against the NEVER list, and lint the UI code it just wrote. It works with Claude Code, Cursor, VS Code (Copilot), and other MCP clients. See the [setup guide](./mcp/README.md).
+
 ---
 
 ## Why this matters across industries
